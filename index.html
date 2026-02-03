@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Antigravity Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+    <div id="app">
+        <div class="background-canvas"></div>
+
+        <!-- Navigation -->
+        <nav class="glass-nav">
+            <div class="logo">AG</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Start</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="floating-container">
+                <h1 class="glitch-text" data-text="CREATIVE_TECH">CREATIVE_TECH</h1>
+                <h2 class="subtitle">DESIGNER / VISIONARY</h2>
+                <p class="tagline">Suspended in the space between design and code.</p>
+            </div>
+            <div class="scroll-indicator">
+                <span>Explore</span>
+                <div class="line"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="card glass-panel tilt-card">
+                <h3>01. Identity</h3>
+                <p>I craft digital experiences that defy gravity. Weightless interfaces, immersive interactions, and
+                    futuristic aesthetics.</p>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <h2 class="section-title">Selected Works</h2>
+            <div class="project-grid">
+                <!-- Projects will be injected here or statically placed -->
+                <div class="project-card glass-panel">
+                    <div class="project-content">
+                        <h4>Project Alpha</h4>
+                        <p>Next-gen dashboard interface.</p>
+                    </div>
+                </div>
+                <div class="project-card glass-panel">
+                    <div class="project-content">
+                        <h4>Neon Flux</h4>
+                        <p>WebGL musical visualization.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <h2 class="section-title">Arsenal</h2>
+            <div class="skills-orbit">
+                <div class="skill-item glass-panel" style="--i:1">UI/UX</div>
+                <div class="skill-item glass-panel" style="--i:2">React</div>
+                <div class="skill-item glass-panel" style="--i:3">WebGL</div>
+                <div class="skill-item glass-panel" style="--i:4">Node.js</div>
+                <div class="skill-item glass-panel" style="--i:5">Design</div>
+                <div class="core-skill glow-text">TECH</div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="contact-form-container glass-panel">
+                <h2>Initialize Contact</h2>
+                <form id="contact-form">
+                    <div class="input-group">
+                        <input type="text" required placeholder=" ">
+                        <label>Identity</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" required placeholder=" ">
+                        <label>Frequency (Email)</label>
+                    </div>
+                    <button type="submit" class="cyber-btn">Transmit</button>
+                </form>
+            </div>
+        </section>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
